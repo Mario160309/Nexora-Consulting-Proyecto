@@ -8,7 +8,7 @@
 
 .NOTES
     Consultora: Nexora Consulting
-    Autores:    Mario
+    Autor:    Mario
 #>
 
 # Convierte los errores no terminantes en excepciones para poder capturarlos con try/catch
