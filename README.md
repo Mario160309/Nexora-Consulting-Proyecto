@@ -44,4 +44,4 @@ Red: 192.168.1.0/24
 
 ## Logotipo
 
-![Logotipo](Imagenes/imagen1.png)
+![Logotipo](Imagenes/icono-nexora-consulting.png)
