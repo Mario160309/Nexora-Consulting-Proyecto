@@ -1,7 +1,7 @@
 # Presentación del cliente: TRIADA SPORT
 
 **Consultora:** Nexora Consulting
-**Autores:** Mario
+**Autor:** Mario
 **Proyecto:** Revisión de la infraestructura informática de TRIADA SPORT
 **Documento:** Fase inicial · Conocimiento del cliente y comprensión del encargo
 
