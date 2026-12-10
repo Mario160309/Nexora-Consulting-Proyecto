@@ -1,7 +1,7 @@
 # Registro de equipos de TRIADA SPORT: explicación del script
 
 **Consultora:** Nexora Consulting
-**Autores:** Mario
+**Autor:** Mario
 **Archivo:** `registro-equipos.ps1`
 
 ---
